@@ -1,0 +1,9 @@
+
+{
+"name":"Aria di Natura",
+"short_name":"ADN",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#16352b",
+"theme_color":"#16352b"
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aria di Natura</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#16352b">
+</head>
+<body>
+
+<div class="sidebar">
+<h1>🌿 Aria di Natura</h1>
+
+<button onclick="showPage('dashboard')">🏠 Dashboard</button>
+<button onclick="showPage('aggiungi')">➕ Aggiungi</button>
+<button onclick="showPage('api')">🐝 Apicoltura</button>
+<button onclick="showPage('zafferano')">🌸 Zafferano</button>
+<button onclick="showPage('avicoltura')">🐔 Avicoltura</button>
+</div>
+
+<div class="main">
+
+<div id="dashboard" class="page active">
+
+<div class="cards">
+
+<div class="card green">
+<h3>Guadagni</h3>
+<h1 id="guadagni">€0</h1>
+</div>
+
+<div class="card red">
+<h3>Spese</h3>
+<h1 id="spese">€0</h1>
+</div>
+
+<div class="card orange">
+<h3>Prelievi</h3>
+<h1 id="prelievi">€0</h1>
+</div>
+
+<div class="card dark">
+<h3>Saldo Totale</h3>
+<h1 id="saldo">€0</h1>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Movimenti</h2>
+
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Tipo</th>
+<th>Categoria</th>
+<th>Motivo</th>
+<th>Importo</th>
+<th>Azioni</th>
+</tr>
+</thead>
+
+<tbody id="listaMovimenti"></tbody>
+
+</table>
+</div>
+
+</div>
+
+<div id="aggiungi" class="page">
+
+<div class="section">
+
+<h2>Aggiungi Movimento</h2>
+
+<label>Data</label>
+<input type="date" id="data">
+
+<label>Tipo</label>
+<select id="tipo">
+<option value="guadagno">Guadagno</option>
+<option value="spesa">Spesa</option>
+<option value="prelievo">Prelievo</option>
+<option value="fondo">Fondo</option>
+</select>
+
+<label>Categoria</label>
+<select id="categoria">
+<option>Apicoltura</option>
+<option>Zafferano</option>
+<option>Avicoltura</option>
+</select>
+
+<label>Importo</label>
+<input type="number" id="importo">
+
+<label>Motivo</label>
+<input type="text" id="motivo">
+
+<button onclick="salvaMovimento()">Salva Movimento</button>
+
+</div>
+
+</div>
+
+<div id="api" class="page category api-bg">
+<h1>🐝 Apicoltura</h1>
+<div id="listaApi"></div>
+</div>
+
+<div id="zafferano" class="page category zaf-bg">
+<h1>🌸 Zafferano</h1>
+<div id="listaZafferano"></div>
+</div>
+
+<div id="avicoltura" class="page category avi-bg">
+<h1>🐔 Avicoltura</h1>
+<div id="listaAvicoltura"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
